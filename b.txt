@@ -1,1 +1,2 @@
 B
+another line of text
